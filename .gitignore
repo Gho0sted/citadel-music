@@ -1,0 +1,5 @@
+data.json
+.obsidian/
+node_modules/
+*.zip
+.env*

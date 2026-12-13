@@ -1,0 +1,9 @@
+{
+  "id": "citadel-music",
+  "name": "Citadel Music",
+  "version": "1.4.1",
+  "minAppVersion": "1.5.0",
+  "description": "Organize tracks as Markdown notes, rate your collection, and sync public Yandex Music playlists. Russian interface.",
+  "author": "Gho0sted",
+  "isDesktopOnly": false
+}
